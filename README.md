@@ -33,3 +33,4 @@ SQL and Power BI analysis of **4,000 in-patient admissions** across a network of
 5. **Doctors (`sql/doctor.sql`):** Analyses potential increments in revenue and admissions both overall with experience and within each specialty.
 6. **Outcome Based Analysis (`sql/outcome_analysis.sql`):** Identifies which diagnoses, admission types, ownerships, and insurance types have higher incidences of LAMA, readmissions, and deaths, along with hospital-level outcome breakdowns.
 7. **Interactive Dashboard (`Hospital_Data.pbix`):** Presents the analyzed SQL outputs in a consolidated Power BI report covering hospital ownership performance, patient migration, seasonal trends, physician experience tiers, and clinical outcomes.
+8. **Analytical Readout (`Analytical_Readout.docx`):** Provides a structured summary document covering key findings, methodological limitations, and recommendations.
