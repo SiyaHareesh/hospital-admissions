@@ -1,10 +1,10 @@
 # Hospital Admissions Analytics
 
-SQL and Power BI analysis of **4,000 in-patient admissions** across a network of **30 hospitals** (source: **DataStride**), covering ownership economics, patient migration, insurance distribution, seasonal surge patterns, physician experience tiers, and clinical outcomes (`LAMA`, 30-day readmissions, and mortality). Raw data `INSERT` scripts are excluded from this repository to keep the codebase clean and avoid exposing raw records.
+SQL and Power BI analysis of **4,000 in-patient admissions** across a network of **30 hospitals** (source: **DataStride**), covering ownership economics, patient migration, insurance distribution, seasonal surge patterns, physician experience tiers, and clinical outcomes (`LAMA`, 30-day readmissions, and mortality).
 
 ## Dataset & Schema Overview
 
-* **Data Source:** DataStride
+* **Data Source:** [DataStride](https://datastride.oranjestride.com/datasets)
 * **Scale:** 4,000 in-patient admission records across 30 hospitals, capturing specialties, doctors, patients, diagnoses, length of stay, billing, and payment/insurance coverage.
 * **Semi-Star Schema:**
   * **Fact Table:** `hsp_admissions`
@@ -19,16 +19,10 @@ SQL and Power BI analysis of **4,000 in-patient admissions** across a network of
 │   ├── 02_migrant_patients.sql
 │   ├── 03_insurance_analysis.sql
 │   ├── 04_seasonality.sql
-│   ├── doctor.sql
-│   └── outcome_analysis.sql
+│   ├── 05_doctor.sql
+│   └── 06_outcome_analysis.sql
 └── README.md
 ```
-
-## Analytical Views
-
-* **`hsp_doc_hospital` / `hsp_doc_hospital_1`**: Joins `hsp_doctors` with `hsp_hospitals` on `hospital_id`.
-* **`hsp_doc_hosp_admissions` / `hsp_doc_hosp_admissions_1`**: Connects provider and hospital fields to `hsp_admissions` (including `season` after `04_seasonality.sql` updates `hsp_admissions`).
-* **`doctor_data`**: Aggregates admission counts and billed revenue per doctor across `hsp_doc_hosp_admissions_1`.
 
 ## Analytical Scope
 
