@@ -86,7 +86,7 @@ SELECT
     admission_type,
     COUNT(CASE WHEN readmitted_30d!=0 THEN 1 END) AS readmission,
     COUNT(admission_id) AS total,
-    ((COUNT(CASE WHEN outcome='LAMA' THEN 1 END)*100)/COUNT(admission_id)) AS readmission_rate
+    ((COUNT(CASE WHEN readmitted_30d!=0 THEN 1 END)*100)/COUNT(admission_id)) AS readmission_rate
 FROM hsp_doc_hosp_admissions_1
 GROUP BY admission_type
 ORDER BY readmission_rate DESC;
