@@ -1,6 +1,6 @@
 # Hospital Admissions Analytics
 
-SQL and Power BI analysis of **4,000 in-patient admissions** across a network of **30 hospitals** (source: **DataStride**), covering ownership economics, patient migration, insurance distribution, seasonal surge patterns, physician experience tiers, and clinical outcomes (`LAMA`, 30-day readmissions, and mortality).
+SQL and Power BI analysis of **4,000 in-patient admissions** across a network of **30 hospitals** (source: **DataStride**), covering ownership economics, patient migration, insurance distribution, seasonal surge patterns, physician experience tiers, and clinical outcomes (LAMA, 30-day readmissions, and mortality).
 
 ## Dataset & Schema Overview
 
